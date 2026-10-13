@@ -20,6 +20,7 @@ const labels = {
   moon: mapT(tide.moon),
   strength: mapT(tide.strength),
   adv: mapT(tide.adv),
+  snapshotNote: mapT(tide.snapshotNote),
 };
 
 // Fetched server-side (cached + de-duplicated); the client refreshes it live.
@@ -57,7 +58,15 @@ const labelsJson = JSON.stringify(labels).replace(/</g, '\\u003c');
     }
     // Refresh with live values once the page is interactive.
     getTide(lat, lng).then((d) => {
-      if (d && root.isConnected) root.innerHTML = renderTideHtml(d, labels, locale);
+      if (!root.isConnected) return;
+      if (d) {
+        root.innerHTML = renderTideHtml(d, labels, locale);
+      } else {
+        const note = document.createElement('div');
+        note.className = 'mt-8 text-center text-xs text-[color:var(--color-moss)]/50';
+        note.textContent = labels.snapshotNote;
+        root.appendChild(note);
+      }
     });
   }
 </script>

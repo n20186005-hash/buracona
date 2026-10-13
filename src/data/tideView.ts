@@ -99,7 +99,7 @@ export function renderTideHtml(d: TideData | null, L: any, locale: string): stri
   const pos = span > 0.01 ? (d.current - d.dayMin) / span : 0.5;
   const pct = Math.round(pos * 100);
   const adv = buildTideAdvice(d);
-  const updated = hhmm(d.updatedIso);
+  const updated = d.updatedIso ? `${d.updatedIso.slice(0, 10)} ${d.updatedIso.slice(11, 16)}` : '';
 
   const trend = d.rising ? L.rising : L.falling;
   const nextHigh = d.nextHigh ? `${esc(L.nextHigh)} ${hhmm(d.nextHigh.time)}` : '';

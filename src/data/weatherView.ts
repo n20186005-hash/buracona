@@ -95,7 +95,7 @@ export function renderWeatherHtml(d: WeatherData | null, L: any, locale: string)
   const band = windBandOf(windRef);
   const uvB = uvBandOf(today.uv);
   const adv = buildAdvice(d);
-  const hhmm = d.updatedIso ? d.updatedIso.slice(11, 16) : '';
+  const updated = d.updatedIso ? `${d.updatedIso.slice(0, 10)} ${d.updatedIso.slice(11, 16)}` : '';
 
   const stats: Array<[string, string]> = [
     [L.humidity, `${round(d.current.humidity)}%`],
@@ -125,7 +125,7 @@ export function renderWeatherHtml(d: WeatherData | null, L: any, locale: string)
           .join('')}
       </div>
     </div>
-    ${hhmm ? `<div class="mt-6 pt-5 border-t border-white/10 text-xs text-white/40">${esc(L.updatedAt)} ${esc(hhmm)}</div>` : ''}
+    ${updated ? `<div class="mt-6 pt-5 border-t border-white/10 text-xs text-white/40">${esc(L.updatedAt)} ${esc(updated)}</div>` : ''}
   </div>`;
 
   const forecast = `<div class="mt-10">

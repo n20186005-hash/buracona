@@ -40,10 +40,10 @@ export const SITE = {
   // Latest rating snapshot — synced from Google Maps user reviews
   rating: 4.3,
   ratingMax: 5,
-  reviewCount: 4858,
-  ratingSyncedAt: '2026 年 9 月',
-  ratingSyncedAtEn: 'September 2026',
-  ratingSyncedAtPt: 'setembro de 2026',
+  reviewCount: 4889,
+  ratingSyncedAt: '2026 年 10 月',
+  ratingSyncedAtEn: 'October 2026',
+  ratingSyncedAtPt: 'outubro de 2026',
 
   // Opening hours
   openingHours: 'Mo-Su 09:00-18:00',

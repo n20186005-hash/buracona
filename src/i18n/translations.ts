@@ -27,9 +27,9 @@ export const viewMode = {
 // ── Hero ──
 export const hero = {
   title: {
-    zh: `Buracona 蓝眼岩洞<br/><span class="italic text-[color:var(--color-sun)]">Blue Eye Cave · Palmeira</span>`,
-    en: `Buracona - Blue Eye Cave<br/><span class="italic text-[color:var(--color-sun)]">Palmeira · Sal · Cape Verde</span>`,
-    pt: `Buracona - Blue Eye Cave<br/><span class="italic text-[color:var(--color-sun)]">Palmeira · Sal · Cabo Verde</span>`,
+    zh: `Buracona 蓝眼岩洞<br/><span class="italic text-[color:var(--color-sun)]">Olho Azul · 萨尔岛 · 佛得角</span>`,
+    en: `Buracona Blue Eye Cave<br/><span class="italic text-[color:var(--color-sun)]">Sal Island · Cape Verde</span>`,
+    pt: `Buracona (Olho Azul)<br/><span class="italic text-[color:var(--color-sun)]">Ilha do Sal · Cabo Verde</span>`,
   } as T,
   subtitle: {
     zh: `Buracona · 萨尔岛帕尔梅拉附近的玄武岩裂隙蓝眼岩洞 —— 阳光穿过海水，在洞底折射出深邃的蓝光，是佛得角最神秘的自然奇景之一。`,
@@ -61,9 +61,9 @@ export const hero = {
   } as T,
   // 评分同步来源小字（H1 下方）
   ratingSource: {
-    zh: `评分与评价数同步自谷歌地图（Google Maps）用户评价 · 2026 年 9 月 · 点击查看谷歌地图全部评价↗`,
-    en: `Ratings & review counts synced from Google Maps user reviews · September 2026 · View all Google Maps reviews ↗`,
-    pt: `Classificações e número de avaliações sincronizados das avaliações de utilizadores do Google Maps · setembro de 2026 · Ver todas as avaliações no Google Maps ↗`,
+    zh: `评分与评价数同步自谷歌地图（Google Maps）用户评价 · 2026 年 10 月 · 点击查看谷歌地图全部评价↗`,
+    en: `Ratings & review counts synced from Google Maps user reviews · October 2026 · View all Google Maps reviews ↗`,
+    pt: `Classificações e número de avaliações sincronizados das avaliações de utilizadores do Google Maps · outubro de 2026 · Ver todas as avaliações no Google Maps ↗`,
   } as T,
 };
 
@@ -186,9 +186,9 @@ export const encyclopedia = {
       icon: '🌋',
       title: { zh: `"Buracona" 名字的由来`, en: `The name "Buracona"`, pt: `O nome "Buracona"` } as T,
       body: {
-        zh: `<p>"Buracona" 在佛得角克里奥尔语中意为"大洞"。萨尔岛源于海底火山喷发：玄武质熔岩冷却成黑色<strong>玄武岩</strong>，在岛的西北角被地壳张裂与海浪侵蚀撕开裂隙与海蚀洞。海水顺着裂缝灌入低洼处，形成潮池与水下洞穴。</p><p><span class="science-only">严格说，Buracona 并非典型海洋学意义上的“蓝洞（Blue Hole）”垂直沉洞，而更接近海岸裂隙潮池与海蚀洞系统。</span>洞口朝向与裂隙深度，决定了阳光能在正午折射出那束著名的蓝光。</p>`,
-        en: `<p>"Buracona" means "the big hole" in Cape Verdean Creole. Sal rose from submarine volcanism: basaltic lava cooled into black <strong>basalt</strong>, then tectonic cracking and Atlantic erosion opened fissures and sea caves along the northwest coast. Seawater flooded the low ground and shaped tide pools and underwater cavities.</p><p><span class="science-only">Strictly speaking, Buracona is not a classic oceanographic “Blue Hole” (a vertical sinkhole), but a coastal fissure–tide-pool and sea-cave system.</span> The opening's orientation and the fissure's depth are what allow the sun to refract that famous blue glow at noon.</p>`,
-        pt: `<p>"Buracona" significa "o buraco grande" em crioulo cabo-verdiano. O Sal nasceu de vulcanismo submarino: lava basáltica arrefeceu em <strong>basalto</strong> negro, e depois fraturas tectónicas e a erosão do Atlântico abriram fendas e grutas marinhas na costa noroeste. A água do mar invadiu as zonas baixas, formando poças de maré e cavidades submersas.</p><p><span class="science-only">Em termos estritos, a Buracona não é um “Blue Hole” vertical típico, mas um sistema costeiro de fendas, poças e grutas marinhas.</span> A orientação da abertura e a profundidade da fenda deixam o sol refratar aquele azul famoso ao meio-dia.</p>`,
+        zh: `<p>"Buracona" 在佛得角克里奥尔语中意为"大洞"。萨尔岛源于海底火山喷发：玄武质熔岩冷却成黑色<strong>玄武岩</strong>，在岛的西北角被地壳张裂与海浪侵蚀撕开裂隙与海蚀洞。海水顺着裂缝灌入低洼处，形成潮池与水下洞穴。</p><p><span class="science-only">严格说，Buracona 并非典型海洋学意义上的"蓝洞（Blue Hole）"垂直沉洞，而更接近海岸裂隙潮池与海蚀洞系统。</span>洞口朝向与裂隙深度，决定了阳光能在正午折射出那束著名的蓝光。</p>`,
+        en: `<p>"Buracona" means "the big hole" in Cape Verdean Creole. Sal rose from submarine volcanism: basaltic lava cooled into black <strong>basalt</strong>, then tectonic cracking and Atlantic erosion opened fissures and sea caves along the northwest coast. Seawater flooded the low ground and shaped tide pools and underwater cavities.</p><p><span class="science-only">Strictly speaking, Buracona is not a classic oceanographic "Blue Hole" (a vertical sinkhole), but a coastal fissure–tide-pool and sea-cave system.</span> The opening's orientation and the fissure's depth are what allow the sun to refract that famous blue glow at noon.</p>`,
+        pt: `<p>"Buracona" significa "o buraco grande" em crioulo cabo-verdiano. O Sal nasceu de vulcanismo submarino: lava basáltica arrefeceu em <strong>basalto</strong> negro, e depois fraturas tectónicas e a erosão do Atlântico abriram fendas e grutas marinhas na costa noroeste. A água do mar invadiu as zonas baixas, formando poças de maré e cavidades submersas.</p><p><span class="science-only">Em termos estritos, a Buracona não é um "Blue Hole" vertical típico, mas um sistema costeiro de fendas, poças e grutas marinhas.</span> A orientação da abertura e a profundidade da fenda deixam o sol refratar aquele azul famoso ao meio-dia.</p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-5.jpg',
     },
@@ -226,19 +226,19 @@ export const encyclopedia = {
       icon: '⛵',
       title: { zh: `大航海时代的暗礁与灯塔`, en: `Reefs & logbooks of the Age of Sail`, pt: `Recifes e diários da Era das Navegações` } as T,
       body: {
-        zh: `<p>15 世纪起，佛得角成为葡萄牙大航海时代穿越大西洋的关键补给与航路节点。萨尔岛西北部这段崎岖玄武岩海岸，曾在早期航海日志中被反复标注为“危险水域”：海浪与暗礁会在夜间无声撕裂船体。</p><p>在这样的地理背景下，Buracona 一带的岩洞与背风岩台，曾被幸存水手当作暂避风暴与整备的天然庇护所。今天你站在洞口俯看蓝光，也是在与一段大西洋航路史擦肩而过。</p>`,
-        en: `<p>From the 15th century onward, Cape Verde became a key waypoint in Portuguese Atlantic navigation. Along Sal’s northwest, jagged basalt coastline was repeatedly marked in early logbooks as hazardous: reefs and surf could tear hulls apart, especially at night.</p><p>In that setting, the caves and leeward ledges around Buracona likely served as natural shelter for sailors seeking a moment of calm after a storm. When you lean over the opening today, you are also touching the edge of an Atlantic maritime history.</p>`,
+        zh: `<p>15 世纪起，佛得角成为葡萄牙大航海时代穿越大西洋的关键补给与航路节点。萨尔岛西北部这段崎岖玄武岩海岸，曾在早期航海日志中被反复标注为"危险水域"：海浪与暗礁会在夜间无声撕裂船体。</p><p>在这样的地理背景下，Buracona 一带的岩洞与背风岩台，曾被幸存水手当作暂避风暴与整备的天然庇护所。今天你站在洞口俯看蓝光，也是在与一段大西洋航路史擦肩而过。</p>`,
+        en: `<p>From the 15th century onward, Cape Verde became a key waypoint in Portuguese Atlantic navigation. Along Sal's northwest, jagged basalt coastline was repeatedly marked in early logbooks as hazardous: reefs and surf could tear hulls apart, especially at night.</p><p>In that setting, the caves and leeward ledges around Buracona likely served as natural shelter for sailors seeking a moment of calm after a storm. When you lean over the opening today, you are also touching the edge of an Atlantic maritime history.</p>`,
         pt: `<p>Desde o século XV, Cabo Verde tornou-se um ponto-chave nas rotas atlânticas portuguesas. No noroeste do Sal, a costa basáltica recortada aparece em relatos antigos como zona perigosa: recifes e rebentação podiam rasgar cascos, sobretudo à noite.</p><p>Nesse contexto, grutas e plataformas abrigadas na área da Buracona podem ter servido como refúgio natural para marinheiros após tempestades. Ao olhar o azul hoje, toca também uma margem da história marítima do Atlântico.</p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-15.jpg',
     },
     {
       icon: '🧿',
-      title: { zh: `“海神之眼”：渔民的口耳传说`, en: `“The Sea God's Eye”: a fishermen's tale`, pt: `“O Olho do Mar”: uma lenda de pescadores` } as T,
+      title: { zh: `"海神之眼"：渔民的口耳传说`, en: `"The Sea God's Eye": a fishermen's tale`, pt: `"O Olho do Mar": uma lenda de pescadores` } as T,
       body: {
-        zh: `<p>在当地渔民的讲述里，Buracona 不只是一处岩洞：它是海洋之神凝视天空的眼睛。只有在正午阳光最烈时，神明才会“睁眼”，让洞底亮起最纯粹的幽蓝。</p><p>传说当然无法替代科学解释，但它提醒我们：同一束光，既属于物理，也属于人类的语言与记忆。<span class="science-only">如果你愿意，把这则故事当作“文化的结构化数据”——它让冰冷的玄武岩获得了温度。</span></p>`,
-        en: `<p>In local fishermen’s telling, Buracona is more than a rock cavity: it is the sea god’s eye watching the sky. Only when the midday sun is strongest does the deity “open” the eye, turning the bottom into its purest blue.</p><p>Legends do not replace science, but they remind us that the same beam of light belongs to physics and to human memory. <span class="science-only">Think of it as cultural “structured data” — a way basalt becomes warm with meaning.</span></p>`,
-        pt: `<p>Na voz dos pescadores locais, a Buracona não é só uma gruta: é o olho do deus do mar a olhar o céu. Apenas quando o sol do meio-dia é mais forte o deus “abre” o olho, e o fundo brilha num azul puro.</p><p>Lendas não substituem ciência, mas lembram que a mesma luz pertence à física e à memória humana. <span class="science-only">Veja como “dados estruturados culturais” — uma forma de dar calor ao basalto.</span></p>`,
+        zh: `<p>在当地渔民的讲述里，Buracona 不只是一处岩洞：它是海洋之神凝视天空的眼睛。只有在正午阳光最烈时，神明才会"睁眼"，让洞底亮起最纯粹的幽蓝。</p><p>传说当然无法替代科学解释，但它提醒我们：同一束光，既属于物理，也属于人类的语言与记忆。<span class="science-only">如果你愿意，把这则故事当作"文化的结构化数据"——它让冰冷的玄武岩获得了温度。</span></p>`,
+        en: `<p>In local fishermen's telling, Buracona is more than a rock cavity: it is the sea god's eye watching the sky. Only when the midday sun is strongest does the deity "open" the eye, turning the bottom into its purest blue.</p><p>Legends do not replace science, but they remind us that the same beam of light belongs to physics and to human memory. <span class="science-only">Think of it as cultural "structured data" — a way basalt becomes warm with meaning.</span></p>`,
+        pt: `<p>Na voz dos pescadores locais, a Buracona não é só uma gruta: é o olho do deus do mar a olhar o céu. Apenas quando o sol do meio-dia é mais forte o deus "abre" o olho, e o fundo brilha num azul puro.</p><p>Lendas não substituem ciência, mas lembram que a mesma luz pertence à física e à memória humana. <span class="science-only">Veja como "dados estruturados culturais" — uma forma de dar calor ao basalto.</span></p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-16.jpg',
     },
@@ -246,9 +246,9 @@ export const encyclopedia = {
       icon: '🗿',
       title: { zh: `五千万年的地质切片`, en: `A 50‑million‑year geology slice`, pt: `Um corte geológico de 50 milhões de anos` } as T,
       body: {
-        zh: `<p>萨尔岛被认为是佛得角群岛中最古老的岛屿之一。你脚下的黑色玄武岩不是一蹴而就：它来自多次海底喷发的叠加，随后又被大西洋的盐雾、风与浪，持续侵蚀与抛光了数千万年。</p><p>Buracona 的裂隙与海蚀洞，正是地壳张裂与海浪侵蚀共同作用的“活化石”。<span class="science-only">玄武岩的深色吸热强、风化后边缘锋利，这也解释了为何这里必须穿包裹性好的鞋。</span></p>`,
-        en: `<p>Sal is often described as one of the oldest islands in Cape Verde. The black basalt underfoot was not formed in a single moment: it is built from repeated submarine eruptions, then sculpted and polished for tens of millions of years by Atlantic salt spray, wind and waves.</p><p>Buracona’s fissures and sea caves are living fossils of crustal cracking plus marine erosion. <span class="science-only">Basalt is dark and heat-absorbing, and weathering can leave razor edges — a geological reason behind the “closed shoes” rule.</span></p>`,
-        pt: `<p>O Sal é frequentemente apontado como uma das ilhas mais antigas de Cabo Verde. O basalto negro aos seus pés não nasceu num só episódio: é a soma de erupções submarinas repetidas, depois esculpidas por dezenas de milhões de anos de sal, vento e ondas do Atlântico.</p><p>As fendas e grutas da Buracona são “fósseis vivos” da fratura da crosta somada à erosão marinha. <span class="science-only">O basalto é escuro, absorve calor e pode ficar cortante com a meteorização — daí a importância de calçado fechado.</span></p>`,
+        zh: `<p>萨尔岛被认为是佛得角群岛中最古老的岛屿之一。你脚下的黑色玄武岩不是一蹴而就：它来自多次海底喷发的叠加，随后又被大西洋的盐雾、风与浪，持续侵蚀与抛光了数千万年。</p><p>Buracona 的裂隙与海蚀洞，正是地壳张裂与海浪侵蚀共同作用的"活化石"。<span class="science-only">玄武岩的深色吸热强、风化后边缘锋利，这也解释了为何这里必须穿包裹性好的鞋。</span></p>`,
+        en: `<p>Sal is often described as one of the oldest islands in Cape Verde. The black basalt underfoot was not formed in a single moment: it is built from repeated submarine eruptions, then sculpted and polished for tens of millions of years by Atlantic salt spray, wind and waves.</p><p>Buracona's fissures and sea caves are living fossils of crustal cracking plus marine erosion. <span class="science-only">Basalt is dark and heat-absorbing, and weathering can leave razor edges — a geological reason behind the "closed shoes" rule.</span></p>`,
+        pt: `<p>O Sal é frequentemente apontado como uma das ilhas mais antigas de Cabo Verde. O basalto negro aos seus pés não nasceu num só episódio: é a soma de erupções submarinas repetidas, depois esculpidas por dezenas de milhões de anos de sal, vento e ondas do Atlântico.</p><p>As fendas e grutas da Buracona são "fósseis vivos" da fratura da crosta somada à erosão marinha. <span class="science-only">O basalto é escuro, absorve calor e pode ficar cortante com a meteorização — daí a importância de calçado fechado.</span></p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-17.jpg',
     },
@@ -256,19 +256,19 @@ export const encyclopedia = {
       icon: '🕳️',
       title: { zh: `探秘 22 米深的水下隧道`, en: `A 22‑metre underwater tunnel`, pt: `Um túnel submerso de 22 metros` } as T,
       body: {
-        zh: `<p>“蓝眼”不仅是洞口的光影魔术。在这汪碧绿与深蓝交织的池水下方，隐藏着一条深达约 22 米的天然水下隧道，海水通过它与大西洋相连。</p><p><span class="science-only">对持有专业资质的洞穴潜水员而言，这是一扇可以从岩洞进入深海的门；对普通游客而言，它则提醒我们：请勿擅自下水、勿向洞内投掷物品。</span></p>`,
-        en: `<p>The “Blue Eye” is not just surface optics. Beneath the green‑and‑blue pool lies a natural underwater tunnel reaching roughly 22 metres deep, connecting the cavity to the Atlantic.</p><p><span class="science-only">For certified cave divers it can be a gateway from rock to open ocean; for most visitors it is a reminder: do not enter the Eye, and never throw anything into the cavity.</span></p>`,
-        pt: `<p>O “Olho Azul” não é só um truque de luz na superfície. Sob a poça há um túnel natural submerso com cerca de 22 metros de profundidade, ligado ao Atlântico.</p><p><span class="science-only">Para mergulhadores de gruta certificados pode ser uma porta para o mar aberto; para a maioria, é um aviso: não entre no Olho Azul e não atire nada para dentro.</span></p>`,
+        zh: `<p>"蓝眼"不仅是洞口的光影魔术。在这汪碧绿与深蓝交织的池水下方，隐藏着一条深达约 22 米的天然水下隧道，海水通过它与大西洋相连。</p><p><span class="science-only">对持有专业资质的洞穴潜水员而言，这是一扇可以从岩洞进入深海的门；对普通游客而言，它则提醒我们：请勿擅自下水、勿向洞内投掷物品。</span></p>`,
+        en: `<p>The "Blue Eye" is not just surface optics. Beneath the green‑and‑blue pool lies a natural underwater tunnel reaching roughly 22 metres deep, connecting the cavity to the Atlantic.</p><p><span class="science-only">For certified cave divers it can be a gateway from rock to open ocean; for most visitors it is a reminder: do not enter the Eye, and never throw anything into the cavity.</span></p>`,
+        pt: `<p>O "Olho Azul" não é só um truque de luz na superfície. Sob a poça há um túnel natural submerso com cerca de 22 metros de profundidade, ligado ao Atlântico.</p><p><span class="science-only">Para mergulhadores de gruta certificados pode ser uma porta para o mar aberto; para a maioria, é um aviso: não entre no Olho Azul e não atire nada para dentro.</span></p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-18.jpg',
     },
     {
       icon: '🧂',
-      title: { zh: `“萨尔”之名：因盐而兴的岛屿`, en: `Why Sal means “salt”`, pt: `Por que Sal é “sal”` } as T,
+      title: { zh: `"萨尔"之名：因盐而兴的岛屿`, en: `Why Sal means "salt"`, pt: `Por que Sal é "sal"` } as T,
       body: {
-        zh: `<p>“Sal” 在葡萄牙语中意为“盐”。从 18 世纪到 20 世纪中期，萨尔岛因制盐与盐贸易而兴，Pedra de Lume 的盐湖便是这一历史的遗迹。</p><p>当你凝视 Buracona 带着盐分的潮池，你看到的不只是蓝光，也是在回望这座岛屿数百年的产业脉络与海洋经济。<span class="science-only">盐雾与盐结晶也会加速岩石风化，这是海岸地貌持续变化的另一把刻刀。</span></p>`,
-        en: `<p>“Sal” means “salt” in Portuguese. From the 18th century into the mid‑20th, salt extraction and trade shaped the island’s economy — and the salt crater at Pedra de Lume is a remaining trace.</p><p>When you look at Buracona’s saline tide pool, you are not only watching blue light; you are also looking back at centuries of coastal industry and ocean economy. <span class="science-only">Salt spray and crystallisation also accelerate rock weathering — another chisel shaping this shoreline.</span></p>`,
-        pt: `<p>“Sal” significa “sal” em português. Do século XVIII até meados do século XX, a extração e o comércio de sal marcaram a economia da ilha — e a cratera de sal em Pedra de Lume é um vestígio.</p><p>Ao olhar a poça salina da Buracona, não vê só o azul: vê também séculos de indústria costeira e economia do mar. <span class="science-only">A maresia e a cristalização do sal aceleram a meteorização — mais uma ferramenta que esculpe esta costa.</span></p>`,
+        zh: `<p>"Sal" 在葡萄牙语中意为"盐"。从 18 世纪到 20 世纪中期，萨尔岛因制盐与盐贸易而兴，Pedra de Lume 的盐湖便是这一历史的遗迹。</p><p>当你凝视 Buracona 带着盐分的潮池，你看到的不只是蓝光，也是在回望这座岛屿数百年的产业脉络与海洋经济。<span class="science-only">盐雾与盐结晶也会加速岩石风化，这是海岸地貌持续变化的另一把刻刀。</span></p>`,
+        en: `<p>"Sal" means "salt" in Portuguese. From the 18th century into the mid‑20th, salt extraction and trade shaped the island's economy — and the salt crater at Pedra de Lume is a remaining trace.</p><p>When you look at Buracona's saline tide pool, you are not only watching blue light; you are also looking back at centuries of coastal industry and ocean economy. <span class="science-only">Salt spray and crystallisation also accelerate rock weathering — another chisel shaping this shoreline.</span></p>`,
+        pt: `<p>"Sal" significa "sal" em português. Do século XVIII até meados do século XX, a extração e o comércio de sal marcaram a economia da ilha — e a cratera de sal em Pedra de Lume é um vestígio.</p><p>Ao olhar a poça salina da Buracona, não vê só o azul: vê também séculos de indústria costeira e economia do mar. <span class="science-only">A maresia e a cristalização do sal aceleram a meteorização — mais uma ferramenta que esculpe esta costa.</span></p>`,
       } as T,
       img: '/gallery/buracona-blue-eye-cave-19.jpg',
     },
@@ -287,7 +287,7 @@ export const climate = {
   nextHigh: { zh: `下次高潮`, en: `Next high`, pt: `Próx. cheia` } as T,
   nextLow: { zh: `下次低潮`, en: `Next low`, pt: `Próx. baixa` } as T,
   timelineLabel: { zh: `蓝眼光照时间轴`, en: `Blue Eye light timeline`, pt: `Linha do tempo da luz` } as T,
-  timelineDesc: { zh: `拖动时间点，直观看“蓝眼”为什么在正午最盛。此为示意曲线（以太阳高度角近似），请以现场观感为准。`, en: `Drag the time to see why the Blue Eye peaks around noon. This is an illustrative curve (approx. sun angle), not a measurement.`, pt: `Arraste a hora para ver por que o Olho Azul atinge o pico ao meio-dia. Curva ilustrativa (aprox. ângulo solar), não é medição.` } as T,
+  timelineDesc: { zh: `拖动时间点，直观看"蓝眼"为什么在正午最盛。此为示意曲线（以太阳高度角近似），请以现场观感为准。`, en: `Drag the time to see why the Blue Eye peaks around noon. This is an illustrative curve (approx. sun angle), not a measurement.`, pt: `Arraste a hora para ver por que o Olho Azul atinge o pico ao meio-dia. Curva ilustrativa (aprox. ângulo solar), não é medição.` } as T,
   timelineTime: { zh: `时间`, en: `Time`, pt: `Hora` } as T,
   timelineGlow: { zh: `蓝光强度`, en: `Blue glow`, pt: `Intensidade do azul` } as T,
   timelineBest: { zh: `推荐窗口：11:00–13:00`, en: `Best window: 11:00–13:00`, pt: `Melhor janela: 11:00–13:00` } as T,
@@ -306,24 +306,16 @@ export const gallery = {
 // ── Reviews ──
 export const reviews = {
   sectionNum: { zh: `游客评价`, en: `Reviews`, pt: `Avaliações` } as T,
-  heading: { zh: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · 来自 4,858 位旅行者`, en: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · from 4,858 travelers`, pt: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · de 4.858 viajantes` } as T,
+  heading: { zh: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · 来自 4,889 位旅行者`, en: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · from 4,889 travelers`, pt: `4.3<span class="text-[color:var(--color-emerald)]">/5</span> · de 4.889 viajantes` } as T,
   // 评价来源说明（区块内）
   sourceNote: {
-    zh: `同步自 Google 地图用户评价，同步时间 2026 年 9 月；版权归原作者与 Google 地图所有`,
-    en: `Synced from Google Maps user reviews, synced September 2026; copyright belongs to the original authors and Google Maps.`,
-    pt: `Sincronizado a partir das avaliações de utilizadores do Google Maps, sincronizado em setembro de 2026; os direitos de autor pertencem aos autores originais e ao Google Maps.`,
+    zh: `同步自 Google 地图用户评价，同步时间 2026 年 10 月；版权归原作者与 Google 地图所有`,
+    en: `Synced from Google Maps user reviews, synced October 2026; copyright belongs to the original authors and Google Maps.`,
+    pt: `Sincronizado a partir das avaliações de utilizadores do Google Maps, sincronizado em outubro de 2026; os direitos de autor pertencem aos autores originais e ao Google Maps.`,
   } as T,
   viewMoreReviews: { zh: `在谷歌地图查看全部评价`, en: `View all reviews on Google Maps`, pt: `Ver todas as avaliações no Google Maps` } as T,
-  items: [
-    { stars: '★★★★★', date: '2026-06', title: { zh: `"科普模式看懂了蓝光"`, en: `"Now I understand the blue"`, pt: `"Agora entendo o azul"` } as T, desc: { zh: `以前只知道“正午最蓝”，这次跟着向导又看了网站的科普解释，才明白是水对红光吸收更强、加上裂隙反射造成的。看懂之后反而更震撼。`, en: `I always heard “noon is bluest”. With the guide + the science notes here, I finally understood the optics — and it made the view even more powerful.`, pt: `Eu só sabia “ao meio-dia é mais azul”. Com o guia e as notas de ciência aqui, entendi a ótica — e fiquei ainda mais impressionado.` } as T, author: 'Aya K. · 🧭 · 🇯🇵' },
-    { stars: '★★★★★', date: '2026-02', title: { zh: `"路况比想象颠簸"`, en: `"Bumpier road than expected"`, pt: `"Estrada mais esburacada"` } as T, desc: { zh: `从 Santa Maria 过来最后一段土路真的很颠，但景色超值。建议早点出发，正午看蓝眼、傍晚去落日之窗，一天安排刚好。`, en: `The last unpaved stretch from Santa Maria is genuinely bumpy, but the payoff is huge. Start early: Blue Eye at noon, sunset window later — perfect day.`, pt: `O último trecho de terra desde Santa Maria é mesmo esburacado, mas vale muito. Saia cedo: Olho Azul ao meio-dia e pôr do sol depois.` } as T, author: 'Nuno P. · 🇵🇹' },
-    { stars: '★★★★★', date: '2025-05', title: { zh: `"正午的蓝光名不虚传"`, en: `"The noon blue lives up to it"`, pt: `"O azul do meio-dia é real"` } as T, desc: { zh: `听向导说正午来，果然没错。约 12 点站在洞口，池水蓝得像被点亮的宝石，手机都拍不出十分之一。`, en: `Our guide said come at noon — he was right. Around 12 the pool glows like a lit gem; no phone captures a tenth of it.`, pt: `O guia disse para vir ao meio-dia — tinha razão. Pelas 12 a poça brilha como gema acesa; nem o telemóvel apanha um décimo.` } as T, author: 'Marina C. · 海洋爱好者 · 🇧🇷' },
-    { stars: '★★★★★', date: '2025-04', title: { zh: `"向导让旅程更有温度"`, en: `"Guides made it warmer"`, pt: `"Os guias deram calor"` } as T, desc: { zh: `买票含向导，本地小哥讲了蓝眼的光学原理和落日之窗的传说，比自己瞎逛有意义多了。`, en: `Ticket includes a guide; the local lad explained the optics of the Blue Eye and the sunset-window legend — far better than wandering alone.`, pt: `O bilhete inclui guia; o rapaz local explicou a ótica do Olho Azul e a lenda do pôr do sol — bem melhor que ir sozinho.` } as T, author: 'James W. · 🇺🇸' },
-    { stars: '★★★★<span class="text-black/20">★</span>', date: '2025-03', title: { zh: `"路远但值得"`, en: `"Far but worth it"`, pt: `"Longe mas vale"` } as T, desc: { zh: `从 Santa Maria 包车过来要四十分钟土路，但看到蓝眼那一刻全值了。建议自备饮水，沿途真的什么都没有。`, en: `About 40 min of track from Santa Maria by taxi, but the Blue Eye made it worthwhile. Bring your own water — there is nothing on the way.`, pt: `Cerca de 40 min de terra de Santa Maria de táxi, mas o Olho Azul compensou. Leve água — não há nada no caminho.` } as T, author: 'Lin Y. · 🇨🇳' },
-    { stars: '★★★★★', date: '2025-06', title: { zh: `"落日之窗太治愈"`, en: `"The sunset window healed me"`, pt: `"A janela do sol curou-me"` } as T, desc: { zh: `看完蓝眼没走，留在落日之窗等到太阳落海。风很大但特别安静，是这趟萨尔岛之行最难忘的十分钟。`, en: `After the Eye we stayed for the sunset window until the sun hit the sea. Windy but deeply quiet — the most unforgettable ten minutes of the trip.`, pt: `Depois do Olho ficámos na janela do sol até o sol cair no mar. Vento forte mas quieto — os dez minutos mais memoráveis da viagem.` } as T, author: 'Sofía R. · 🇦🇷' },
-    { stars: '★★★★★', date: '2025-02', title: { zh: `"泳池清凉舒服"`, en: `"The pool was refreshing"`, pt: `"A poça foi refrescante"` } as T, desc: { zh: `蓝眼不能下水，但旁边的火山岩潮池可以浮潜，水清见底、温度刚好，孩子玩得很开心。`, en: `You can't swim in the Eye, but the neighbouring volcanic pool is great for snorkelling — clear, just the right temperature, kids loved it.`, pt: `No Olho não se nada, mas a poça vulcânica ao lado é ótima para snorkel — água limpa, temperatura certa, as crianças adoraram.` } as T, author: 'Rafael M. · 🇧🇷' },
-    { stars: '★★★★<span class="text-black/20">★</span>', date: '2024-11', title: { zh: `"鞋一定要穿对"`, en: `"Wear the right shoes"`, pt: `"Use o calçado certo"` } as T, desc: { zh: `火山岩又尖又烫，我穿凉鞋差点磨破脚。后来向导提醒才换上运动鞋。提醒后来的朋友一定穿包裹好的鞋。`, en: `The lava is sharp and hot; in sandals I nearly shredded my feet. The guide told me to switch to trainers — a tip for friends who come later: wear closed shoes.`, pt: `A lava é afiada e quente; de sandália quase cortei os pés. O guia mandou calçar ténis — aviso aos amigos: usem calçado fechado.` } as T, author: 'Wang H. · 🇨🇳' },
-  ],
+  // 个体具名评价已移除：仅保留 Google 地图同步的聚合评分快照，不转载任何逐条评价。
+  items: [],
 };
 
 // ── Surrounding ──
@@ -337,11 +329,11 @@ export const surrounding = {
     pt: `Ao visitar a <strong>Buracona - Blue Eye Cave</strong>, os viajantes exploram outras atrações do Sal — especialmente a vila turística <strong>Santa Maria</strong> e as salinas de <strong>Pedra de Lume</strong> a leste, frequentemente unidas ao Olho Azul no mesmo passeio.`,
   } as T,
   items: [
-    { img: '/gallery/buracona-blue-eye-cave-9.jpg', title: '🏖️ Santa Maria', desc: { zh: `萨尔岛最大的度假小镇，绵延的金色沙滩与风帆冲浪闻名。多数游客以此为基地，包车北上前往 Buracona 约 30 公里。`, en: `Sal's main resort town — long golden beaches and windsurfing. Most visitors base here and drive ~30 km north to Buracona.`, pt: `A principal vila turística do Sal — praias douradas e windsurf. A maioria baseia aqui e vai ~30 km norte até a Buracona.` } as T },
-    { img: '/gallery/buracona-blue-eye-cave-11.jpg', title: '🧂 Pedra de Lume 盐湖', desc: { zh: `岛东部的废弃盐矿，高盐度湖水让人轻松漂浮，号称"佛得角的死海"。常与蓝眼岩洞安排在同一日游线路中。`, en: `An abandoned salt mine in the east of the island; its hyper-saline water lets you float effortlessly — the "Dead Sea of Cape Verde". Often paired with Buracona on the same tour.`, pt: `Minas de sal abandonadas a leste; a água hiper-salina faz flutuar sem esforço — o "Mar Morto de Cabo Verde". Muitas vezes junto com a Buracona no mesmo passeio.` } as T },
-    { img: '/gallery/buracona-blue-eye-cave-12.jpg', title: '🌊 Baía da Murdeira', desc: { zh: `萨尔岛南岸的半封闭海湾，水质清澈、风平浪静，是浮潜与观鸟的好去处，沿途还能看到岛上的火烈鸟。`, en: `A semi-enclosed bay on Sal's south coast — clear, calm water, good for snorkelling and birdwatching, with flamingos along the way.`, pt: `Uma baía semi-fechada no sul do Sal — água limpa e calma, boa para snorkel e aves, com flamingos pelo caminho.` } as T },
-    { img: '/gallery/buracona-blue-eye-cave-13.jpg', title: '🦅 Serra Negra', desc: { zh: `萨尔岛南部的自然保护区，保护范围延伸至离岸 300 米的海洋水域。山与海相接，是珍稀海鸟与化石沙丘的共同栖息地。`, en: `A protected area in southern Sal whose boundary extends 300 m offshore. Where mountain meets sea, it shelters rare seabirds and fossil dunes.`, pt: `Área protegida no sul do Sal com limite que se estende 300 m ao largo. Montanha e mar juntos — abrigo de aves marinhas e dunas fósseis.` } as T },
-    { img: '/gallery/buracona-blue-eye-cave-14.jpg', title: '🦁 Monte Leão & Rabo de Junco', desc: { zh: `萨尔岛另一段野性海岸：狮子山的风化山体与 Rabo de Junco 的礁岸线，适合做“陆地风化 vs 海蚀塑形”的时空对比。`, en: `Another wild stretch of Sal: the weathered mass of Monte Leão and the reef coast of Rabo de Junco — perfect for a land‑erosion vs sea‑carving contrast.`, pt: `Outro litoral selvagem do Sal: o maciço erodido do Monte Leão e a costa recifal de Rabo de Junco — ótimo para comparar erosão terrestre e marinha.` } as T },
+    { img: '/gallery/buracona-blue-eye-cave-9.jpg', title: { zh: `🏖️ Santa Maria 圣玛丽亚`, en: `🏖️ Santa Maria`, pt: `🏖️ Santa Maria` } as T, desc: { zh: `萨尔岛最大的度假小镇，绵延的金色沙滩与风帆冲浪闻名。多数游客以此为基地，包车北上前往 Buracona 约 30 公里。`, en: `Sal's main resort town — long golden beaches and windsurfing. Most visitors base here and drive ~30 km north to Buracona.`, pt: `A principal vila turística do Sal — praias douradas e windsurf. A maioria baseia aqui e vai ~30 km norte até a Buracona.` } as T },
+    { img: '/gallery/buracona-blue-eye-cave-11.jpg', title: { zh: `🧂 Pedra de Lume 盐湖`, en: `🧂 Pedra de Lume Salt Lake`, pt: `🧂 Salinas de Pedra de Lume` } as T, desc: { zh: `岛东部的废弃盐矿，高盐度湖水让人轻松漂浮，号称"佛得角的死海"。常与蓝眼岩洞安排在同一日游线路中。`, en: `An abandoned salt mine in the east of the island; its hyper-saline water lets you float effortlessly — the "Dead Sea of Cape Verde". Often paired with Buracona on the same tour.`, pt: `Minas de sal abandonadas a leste; a água hiper-salina faz flutuar sem esforço — o "Mar Morto de Cabo Verde". Muitas vezes junto com a Buracona no mesmo passeio.` } as T },
+    { img: '/gallery/buracona-blue-eye-cave-12.jpg', title: { zh: `🌊 Baía da Murdeira 穆尔代拉湾`, en: `🌊 Baía da Murdeira`, pt: `🌊 Baía da Murdeira` } as T, desc: { zh: `萨尔岛南岸的半封闭海湾，水质清澈、风平浪静，是浮潜与观鸟的好去处，沿途还能看到岛上的火烈鸟。`, en: `A semi-enclosed bay on Sal's south coast — clear, calm water, good for snorkelling and birdwatching, with flamingos along the way.`, pt: `Uma baía semi-fechada no sul do Sal — água limpa e calma, boa para snorkel e aves, com flamingos pelo caminho.` } as T },
+    { img: '/gallery/buracona-blue-eye-cave-13.jpg', title: { zh: `🦅 Serra Negra 内格拉山`, en: `🦅 Serra Negra`, pt: `🦅 Serra Negra` } as T, desc: { zh: `萨尔岛南部的自然保护区，保护范围延伸至离岸 300 米的海洋水域。山与海相接，是珍稀海鸟与化石沙丘的共同栖息地。`, en: `A protected area in southern Sal whose boundary extends 300 m offshore. Where mountain meets sea, it shelters rare seabirds and fossil dunes.`, pt: `Área protegida no sul do Sal com limite que se estende 300 m ao largo. Montanha e mar juntos — abrigo de aves marinhas e dunas fósseis.` } as T },
+    { img: '/gallery/buracona-blue-eye-cave-14.jpg', title: { zh: `🦁 Monte Leão 与 Rabo de Junco`, en: `🦁 Monte Leão & Rabo de Junco`, pt: `🦁 Monte Leão & Rabo de Junco` } as T, desc: { zh: `萨尔岛另一段野性海岸：狮子山的风化山体与 Rabo de Junco 的礁岸线，适合做"陆地风化 vs 海蚀塑形"的时空对比。`, en: `Another wild stretch of Sal: the weathered mass of Monte Leão and the reef coast of Rabo de Junco — perfect for a land‑erosion vs sea‑carving contrast.`, pt: `Outro litoral selvagem do Sal: o maciço erodido do Monte Leão e a costa recifal de Rabo de Junco — ótimo para comparar erosão terrestre e marinha.` } as T },
   ],
 };
 
@@ -439,7 +431,7 @@ export const ecology = {
 
 // ── FAQ (官方访客指南与常见问题) ──
 export const faq = {
-  sectionNum: { zh: `官方访客指南`, en: `Official Visitor Guide`, pt: `Guia Oficial do Visitante` } as T,
+  sectionNum: { zh: `独立访客指南`, en: `Independent Visitor Guide`, pt: `Guia Independente do Visitante` } as T,
   heading: { zh: `访客指南与<em class="text-[color:var(--color-emerald)]">常见问题</em>`, en: `Visitor Guide &<em class="text-[color:var(--color-emerald)]"> FAQ</em>`, pt: `Guia do visitante &<em class="text-[color:var(--color-emerald)]"> perguntas frequentes</em>` } as T,
   disclaimer: {
     zh: `以下信息由 buracona 独立科普团队根据公开资料整理，仅供访客参考。出行前请通过佛得角官方旅游渠道核实最新政策。`,
@@ -635,9 +627,9 @@ export const footer = {
   cookies: { zh: `Cookie 设置`, en: `Cookie Settings`, pt: `Configurações de Cookies` } as T,
   leaveNoTrace: { zh: `游览公约`, en: `Visitor Code`, pt: `Código do Visitante` } as T,
   ratingSource: {
-    zh: `评分与评价数同步自谷歌地图（Google Maps）用户评价 · 2026 年 9 月`,
-    en: `Ratings & review counts synced from Google Maps user reviews · September 2026`,
-    pt: `Classificações e número de avaliações sincronizados do Google Maps · setembro de 2026`,
+    zh: `评分与评价数同步自谷歌地图（Google Maps）用户评价 · 2026 年 10 月`,
+    en: `Ratings & review counts synced from Google Maps user reviews · October 2026`,
+    pt: `Classificações e número de avaliações sincronizados do Google Maps · outubro de 2026`,
   } as T,
 };
 
@@ -751,8 +743,8 @@ export const cookies = {
 
 // ── Meta ──
 export const meta = {
-  title: { zh: `Buracona 蓝眼岩洞 (Palmeira) — 萨尔岛游览指南与位置`, en: `Buracona - Blue Eye Cave (Palmeira) - Visitor Guide & Location`, pt: `Buracona - Blue Eye Cave (Palmeira) - Guia de Visita e Localização` } as T,
-  description: { zh: `Buracona - Blue Eye Cave 完整指南：佛得角萨尔岛 Palmeira 的玄武岩海蚀洞与潮汐蓝池、正午蓝光、落日之窗、开放时间 09:00–18:00、前往 Santa Maria 与 Pedra de Lume 的交通、真实评价与常见问题。`, en: `The complete visitor guide to Buracona - Blue Eye Cave in Palmeira, Sal, Cape Verde: basalt sea caves and tidal blue pools, the midday blue glow, the sunset window, hours 09:00–18:00, transport from Santa Maria and Pedra de Lume, real reviews and FAQ.`, pt: `O guia completo de visita à Buracona - Blue Eye Cave em Palmeira, Sal, Cabo Verde: grutas em basalto e poças de maré azuis, o azul do meio-dia, a janela do sol, horário 09:00–18:00, transporte de Santa Maria e Pedra de Lume, avaliações e FAQ.` } as T,
+  title: { zh: `Buracona 蓝眼岩洞 (Olho Azul) — 萨尔岛游览指南与位置`, en: `Buracona Blue Eye, Sal Island | Best Time & Visitor Guide`, pt: `Buracona (Olho Azul), Ilha do Sal | Entrada e Horário` } as T,
+  description: { zh: `Buracona - Blue Eye Cave（蓝眼岩洞 / Olho Azul）完整指南：佛得角萨尔岛 Palmeira 的玄武岩海蚀洞与潮汐蓝池、正午蓝光、落日之窗、开放时间 09:00–18:00、前往 Santa Maria 与 Pedra de Lume 的交通、聚合评价与常见问题。`, en: `Visit Buracona Blue Eye Cave on Sal Island, Cape Verde. Find the best time to see the blue glow, entry information, directions and practical travel tips.`, pt: `Descubra Buracona e o Olho Azul na Ilha do Sal, Cabo Verde. Saiba quando visitar, como chegar, informações de entrada e dicas para aproveitar a gruta azul.` } as T,
 };
 
 // ── Location & Map ──
@@ -791,11 +783,11 @@ export const sources = {
   } as T,
   ratingTitle: { zh: `景点评价`, en: `Attraction ratings`, pt: `Avaliações da atração` } as T,
   ratingNote: {
-    zh: `同步自 Google 地图用户评价，同步时间 2026 年 9 月；版权归原作者与 Google 地图所有。`,
-    en: `Synced from Google Maps user reviews, synced September 2026; copyright belongs to the original authors and Google Maps.`,
-    pt: `Sincronizado a partir das avaliações de utilizadores do Google Maps, sincronizado em setembro de 2026; os direitos de autor pertencem aos autores originais e ao Google Maps.`,
+    zh: `同步自 Google 地图用户评价，同步时间 2026 年 10 月；版权归原作者与 Google 地图所有。`,
+    en: `Synced from Google Maps user reviews, synced October 2026; copyright belongs to the original authors and Google Maps.`,
+    pt: `Sincronizado a partir das avaliações de utilizadores do Google Maps, sincronizado em outubro de 2026; os direitos de autor pertencem aos autores originais e ao Google Maps.`,
   } as T,
-  ratingSynced: { zh: `同步时间：2026 年 9 月`, en: `Synced: September 2026`, pt: `Sincronizado: setembro de 2026` } as T,
+  ratingSynced: { zh: `同步时间：2026 年 10 月`, en: `Synced: October 2026`, pt: `Sincronizado: outubro de 2026` } as T,
   partnersTitle: { zh: `官方旅游伙伴`, en: `Official tourism partners`, pt: `Parceiros oficiais de turismo` } as T,
   weatherTitle: { zh: `气象与潮汐数据`, en: `Climate & tide data`, pt: `Dados climáticos e de maré` } as T,
   weatherNote: { zh: `数据来源：公开气象与海洋观测服务`, en: `Source: public weather & marine services`, pt: `Fonte: serviços públicos de meteorologia e mar` } as T,
@@ -824,6 +816,7 @@ export const weather = {
   precipLabel: { zh: `降水概率`, en: `Chance of rain`, pt: `Prob. de chuva` } as T,
   precipShort: { zh: `降水`, en: `Rain`, pt: `Chuva` } as T,
   updatedAt: { zh: `更新于`, en: `Updated`, pt: `Atualizado` } as T,
+  snapshotNote: { zh: `实时获取失败，以下为最近一次成功更新的快照。`, en: `Live refresh failed — showing the last successful snapshot.`, pt: `Atualização ao vivo falhou — a mostrar o último instantâneo com sucesso.` } as T,
   forecast7: { zh: `未来 7 天`, en: `7-day forecast`, pt: `Previsão de 7 dias` } as T,
 
   seaTitle: { zh: `海况与下水建议`, en: `Sea conditions & swimming`, pt: `Estado do mar e banhos` } as T,
@@ -946,6 +939,7 @@ export const tide = {
   nextHigh: { zh: `下次高潮`, en: `Next high`, pt: `Próx. preia-mar` } as T,
   nextLow: { zh: `下次低潮`, en: `Next low`, pt: `Próx. baixa-mar` } as T,
   updatedAt: { zh: `更新于`, en: `Updated`, pt: `Atualizado` } as T,
+  snapshotNote: { zh: `实时获取失败，以下为最近一次成功更新的快照。`, en: `Live refresh failed — showing the last successful snapshot.`, pt: `Atualização ao vivo falhou — a mostrar o último instantâneo com sucesso.` } as T,
 
   rangeLabel: { zh: `今日潮差`, en: `Today's range`, pt: `Amplitude hoje` } as T,
   moonLabel: { zh: `月相`, en: `Moon`, pt: `Lua` } as T,

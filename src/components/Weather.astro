@@ -21,6 +21,7 @@ const labels = {
   uv: mapT(weather.uv),
   wind: mapT(weather.wind),
   adv: mapT(weather.adv),
+  snapshotNote: mapT(weather.snapshotNote),
 };
 
 // Fetched server-side (cached + de-duplicated); the client refreshes it live.
@@ -54,7 +55,15 @@ const labelsJson = JSON.stringify(labels).replace(/</g, '\\u003c');
     }
     // Refresh with live values once the page is interactive.
     getWeather(lat, lng).then((d) => {
-      if (d && root.isConnected) root.innerHTML = renderWeatherHtml(d, labels, locale);
+      if (!root.isConnected) return;
+      if (d) {
+        root.innerHTML = renderWeatherHtml(d, labels, locale);
+      } else {
+        const note = document.createElement('div');
+        note.className = 'mt-8 text-center text-xs text-[color:var(--color-moss)]/50';
+        note.textContent = labels.snapshotNote;
+        root.appendChild(note);
+      }
     });
   }
 </script>

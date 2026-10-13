@@ -13,8 +13,9 @@ const gmapsUrl = SITE.mapsShareUrl;
     <h2 class="font-display text-4xl md:text-6xl mt-4" set:html={_(reviews.heading)} /></div>
     <div class="flex gap-1 text-3xl text-[color:var(--color-sun)]">★★★★★</div>
   </div>
+  {reviews.items.length > 0 && (
   <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-    {reviews.items.map((review) => (
+    {(reviews.items as any[]).map((review) => (
       <article class="rounded-3xl bg-white border border-black/5 p-7">
         <div class="flex items-center justify-between"><div class="text-[color:var(--color-sun)]" set:html={review.stars} /><div class="text-xs text-[color:var(--color-moss)]/60">{review.date}</div></div>
         <h4 class="font-display text-xl mt-3" set:html={_(review.title)} />
@@ -23,6 +24,7 @@ const gmapsUrl = SITE.mapsShareUrl;
       </article>
     ))}
   </div>
+  )}
   <!-- 评价来源说明（仅页面展示，不进入 JSON-LD） -->
   <p class="mt-8 text-center text-xs text-[color:var(--color-moss)]/60 max-w-2xl mx-auto leading-relaxed">
     {_(reviews.sourceNote)}

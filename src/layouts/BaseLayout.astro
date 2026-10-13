@@ -1,16 +1,22 @@
 ---
 import '../styles/global.css';
 import type { Lang } from '../i18n/utils';
-import { LANG_LABELS, LANGUAGES } from '../i18n/utils';
+import { LANGUAGES, DEFAULT_LANG } from '../i18n/utils';
 import { SITE } from '../data/site';
 
 interface Props { lang: Lang; title: string; description: string; }
 const { lang, title, description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+// BCP-47 hreflang codes (zh → zh-Hans, Creole → kea-CV).
+const HREFLANG: Record<Lang, string> = { zh: 'zh-Hans', en: 'en', cri: 'kea-CV', pt: 'pt' };
 const alternates = LANGUAGES.map((l) => {
   const path = Astro.url.pathname.replace(`/${lang}`, `/${l}`);
-  return { lang: l, href: new URL(path, Astro.site).href };
+  return { hreflang: HREFLANG[l], href: new URL(path, Astro.site).href };
 });
+// x-default → default locale (pt), so unrecognised locales land on the canonical language.
+const defaultPath = Astro.url.pathname.replace(`/${lang}`, `/${DEFAULT_LANG}`);
+alternates.push({ hreflang: 'x-default', href: new URL(defaultPath, Astro.site).href });
 const ogImage = new URL(SITE.heroImage, Astro.site).href;
 ---
 <!DOCTYPE html>
@@ -20,7 +26,7 @@ const ogImage = new URL(SITE.heroImage, Astro.site).href;
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
+  {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
