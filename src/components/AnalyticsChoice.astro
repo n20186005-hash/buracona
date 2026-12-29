@@ -1,0 +1,22 @@
+---
+import type { Lang } from '../i18n/utils';
+import { analytics } from '../i18n/analytics';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const t = analytics[lang];
+---
+<section id="analytics" aria-labelledby="analytics-title" class="mx-auto max-w-4xl px-5 py-5 bg-white text-[color:var(--color-ink)] rounded-2xl text-sm scroll-mt-20"
+  data-on={t.on} data-off={t.off} data-preview={t.preview} data-failed={t.failed} data-deny={t.deny} data-withdraw={t.withdraw}>
+  <h2 id="analytics-title" class="font-bold">{t.manage}</h2>
+  <p class="mt-1">{t.info} <a class="underline" href={`/${lang}/privacy/`}>{lang === 'zh' ? '隐私政策' : lang === 'en' ? 'Privacy' : lang === 'cri' ? 'Privasidadi' : 'Privacidade'}</a></p>
+  <div class="mt-3 flex flex-wrap items-center gap-3">
+    <button type="button" data-allow hidden>{t.allow}</button>
+    <button type="button" data-deny-choice hidden>{t.deny}</button>
+    <span role="status">{t.off}</span>
+  </div>
+</section>
+<style>
+  #analytics button { min-height: 44px; padding: 8px 14px; border: 1px solid currentColor; border-radius: 22px; font-weight: 600; cursor: pointer; }
+  #analytics button:hover { background: #edf3ef; }
+  #analytics :focus-visible { outline: 3px solid #124834; outline-offset: 3px; }
+</style>

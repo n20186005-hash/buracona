@@ -636,7 +636,7 @@ export const footer = {
 // ── Privacy Policy Page ──
 export const privacy = {
   title: { zh: `隐私政策 — buracona`, en: `Privacy Policy — buracona`, pt: `Política de Privacidade — buracona` } as T,
-  lastUpdated: { zh: `最后更新时间：2026年7月`, en: `Last updated: July 2026`, pt: `Última atualização: Julho de 2026` } as T,
+  lastUpdated: { zh: `最后更新时间：2026年12月`, en: `Last updated: December 2026`, pt: `Última atualização: Dezembro de 2026` } as T,
   h1: { zh: `隐私政策`, en: `Privacy Policy`, pt: `Política de Privacidade` } as T,
   h2_collect: { zh: `我们收集的信息`, en: `Information We Collect`, pt: `Informações que coletamos` } as T,
   p_collect: {
@@ -667,7 +667,7 @@ export const privacy = {
 // ── Terms of Service Page ──
 export const terms = {
   title: { zh: `服务条款 — buracona`, en: `Terms of Service — buracona`, pt: `Termos de Serviço — buracona` } as T,
-  lastUpdated: { zh: `最后更新时间：2026年7月`, en: `Last updated: July 2026`, pt: `Última atualização: Julho de 2026` } as T,
+  lastUpdated: { zh: `最后更新时间：2026年12月`, en: `Last updated: December 2026`, pt: `Última atualização: Dezembro de 2026` } as T,
   h1: { zh: `服务条款`, en: `Terms of Service`, pt: `Termos de Serviço` } as T,
   h2_acceptance: { zh: `接受条款`, en: `Acceptance of Terms`, pt: `Aceitação dos termos` } as T,
   p_acceptance: {
@@ -677,9 +677,9 @@ export const terms = {
   } as T,
   h2_content: { zh: `内容使用`, en: `Content Usage`, pt: `Uso do conteúdo` } as T,
   p_content: {
-    zh: `本网站所有内容仅供参考。我们是一家独立的第三方旅游信息网站，与任何旅游景点、政府机构或商业运营商均无关联。`,
-    en: `All content on this website is for informational purposes only. We are an independent third-party tourism information website and are not affiliated with any tourist attractions, government agencies, or commercial operators.`,
-    pt: `Todo o conteúdo deste site é apenas para fins informativos. Somos um site independente de informações turísticas de terceiros e não temos vínculo com nenhuma atração turística, agência governamental ou operador comercial.`,
+    zh: `本网站所有内容仅供参考。我们是一家独立的第三方旅游信息网站，与任何旅游景点或政府机构均无关联。`,
+    en: `All content on this website is for informational purposes only. We are an independent third-party tourism information website and are not affiliated with any tourist attractions or government agencies.`,
+    pt: `Todo o conteúdo deste site é apenas para fins informativos. Somos um site independente de informações turísticas de terceiros e não temos vínculo com nenhuma atração turística ou agência governamental.`,
   } as T,
   h2_accuracy: { zh: `信息的准确性`, en: `Accuracy of Information`, pt: `Precisão das informações` } as T,
   p_accuracy: {
@@ -705,7 +705,7 @@ export const terms = {
 // ── Cookie Settings Page ──
 export const cookies = {
   title: { zh: `Cookie 设置 — buracona`, en: `Cookie Settings — buracona`, pt: `Configurações de Cookies — buracona` } as T,
-  lastUpdated: { zh: `最后更新时间：2026年7月`, en: `Last updated: July 2026`, pt: `Última atualização: Julho de 2026` } as T,
+  lastUpdated: { zh: `最后更新时间：2026年12月`, en: `Last updated: December 2026`, pt: `Última atualização: Dezembro de 2026` } as T,
   h1: { zh: `Cookie 设置`, en: `Cookie Settings`, pt: `Configurações de Cookies` } as T,
   intro: {
     zh: `我们使用 Cookie 来改善您的浏览体验。您可以在下方管理您的偏好设置。`,

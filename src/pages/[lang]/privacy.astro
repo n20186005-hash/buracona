@@ -1,4 +1,6 @@
 ---
+import { analytics } from '../../i18n/analytics';
+import { visit } from "../../i18n/visit";
 import '../../../src/styles/global.css';
 import { LANGUAGES, type Lang } from '../../i18n/utils';
 import { privacy, footer } from '../../i18n/translations';
@@ -18,8 +20,14 @@ const _ = (s: any) => typeof s === 'string' ? s : (s[lang] || s.pt || '');
   <main class="max-w-3xl mx-auto px-6 pt-24 pb-16">
     <h1 class="font-display text-4xl md:text-5xl mt-10 mb-4">{_(privacy.h1)}</h1>
     <p class="text-sm text-[color:var(--color-moss)]/60 mb-10">{_(privacy.lastUpdated)}</p>
+    <p class="mb-8 leading-relaxed">{visit.policy[lang]}</p>
 
     <section class="space-y-10 text-[color:var(--color-moss)] leading-relaxed">
+      <div>
+        <h2 class="font-display text-2xl mb-3">Google Analytics</h2>
+        <p>{analytics[lang].privacy}</p>
+        <a class="inline-block mt-3 underline" href="#analytics">{analytics[lang].manage}</a>
+      </div>
       <div>
         <h2 class="font-display text-2xl text-[color:var(--color-ink)] mb-3">{_(privacy.h2_collect)}</h2>
         <p>{_(privacy.p_collect)}</p>

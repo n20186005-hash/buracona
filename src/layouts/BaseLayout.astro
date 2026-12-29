@@ -47,14 +47,7 @@ const ogImage = new URL(SITE.heroImage, Astro.site).href;
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   <meta property="og:locale" content={lang === 'zh' ? 'zh_CN' : lang === 'pt' ? 'pt_CV' : lang === 'cri' ? 'kea_CV' : 'en_US'} />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-  <script is:inline>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-HXM22WWPKP');
-  </script>
+  <script is:inline defer src="/analytics-consent.js"></script>
   <script is:inline>
     if ('serviceWorker' in navigator && window.location.protocol === 'https:' && import.meta.env.PROD) {
       window.addEventListener('load', () => {

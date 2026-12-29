@@ -1,4 +1,5 @@
 ---
+import { visit } from "../i18n/visit";
 import type { Lang } from '../i18n/utils';
 import { sources, locationMap } from '../i18n/translations';
 import { SITE } from '../data/site';
@@ -28,8 +29,8 @@ const gmapsUrl = SITE.mapsShareUrl;
       </div>
       <!-- Climate & tide data -->
       <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
-        <div class="text-xs uppercase tracking-widest text-[color:var(--color-sun)] mb-3">{_(sources.weatherTitle)}</div>
-        <p class="text-sm text-white/75 leading-relaxed">{_(sources.weatherNote)}</p>
+        <div class="text-xs uppercase tracking-widest text-[color:var(--color-sun)] mb-3">{visit.sea[lang]}</div>
+        <p class="text-sm text-white/75 leading-relaxed">{visit.credits[lang]}</p>
       </div>
     </div>
   </div>
