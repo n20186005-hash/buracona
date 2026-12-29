@@ -677,9 +677,9 @@ export const terms = {
   } as T,
   h2_content: { zh: `内容使用`, en: `Content Usage`, pt: `Uso do conteúdo` } as T,
   p_content: {
-    zh: `本网站所有内容仅供参考。我们是一家独立的第三方旅游信息网站，与任何旅游景点、政府机构或商业运营商均无关联。`,
-    en: `All content on this website is for informational purposes only. We are an independent third-party tourism information website and are not affiliated with any tourist attractions, government agencies, or commercial operators.`,
-    pt: `Todo o conteúdo deste site é apenas para fins informativos. Somos um site independente de informações turísticas de terceiros e não temos vínculo com nenhuma atração turística, agência governamental ou operador comercial.`,
+    zh: `本网站所有内容仅供参考。我们是独立的第三方旅游信息网站，与景点及政府机构无关联。部分可选商业产品链接可能带来佣金。`,
+    en: `All content on this website is for informational purposes only. We are an independent third-party tourism information website and are not affiliated with the attraction or government agencies. Some optional commercial product links may earn us a commission.`,
+    pt: `Todo o conteúdo deste site é apenas para fins informativos. Somos um site independente de informações turísticas de terceiros, sem vínculo com a atração ou com órgãos governamentais. Alguns links para produtos comerciais opcionais podem gerar uma comissão para nós.`,
   } as T,
   h2_accuracy: { zh: `信息的准确性`, en: `Accuracy of Information`, pt: `Precisão das informações` } as T,
   p_accuracy: {

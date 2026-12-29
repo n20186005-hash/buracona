@@ -5,12 +5,30 @@ import { SITE } from '../data/site';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
 const _ = (s: any) => typeof s === 'string' ? s : (s[lang] || s.pt || '');
+const tourUrl = (() => {
+  try {
+    const url = new URL(import.meta.env.PUBLIC_VIATOR_SAL_TOUR_URL ?? 'https://www.viator.com/tours/Santa-Maria/Half-Day-Tour-Highlights-of-Sal-island-Salinas-Shark-Bay-and-Blue-Eyes/d50200-120356P6?pid=P00339361&mcid=42383&medium=link&campaign=buracona-sal-blue-eye');
+    return url.protocol === 'https:' && (url.hostname === 'viator.com' || url.hostname.endsWith('.viator.com')) && !url.username && !url.password ? url.href : null;
+  } catch { return null; }
+})();
 const coords = `${SITE.latitude.toFixed(5)}° N, ${Math.abs(SITE.longitude).toFixed(5)}° W`;
 ---
 <section id="location" class="max-w-7xl mx-auto px-6 py-24 md:py-32">
   <div class="text-xs uppercase tracking-[0.25em] text-[color:var(--color-emerald)]">10 — {_(locationMap.sectionNum)}</div>
   <h2 class="font-display text-4xl md:text-6xl mt-4 mb-8" set:html={_(locationMap.heading)} />
   <p class="max-w-3xl text-[color:var(--color-moss)]/80 leading-relaxed mb-14">{_(locationMap.intro)}</p>
+
+  {lang === 'en' && tourUrl && (
+    <aside aria-labelledby="sal-tour-heading" class="mb-14 rounded-3xl bg-white border border-black/10 p-6 md:p-8 max-w-3xl">
+      <p class="text-xs uppercase tracking-widest text-[color:var(--color-emerald)]">Optional guided tour</p>
+      <h3 id="sal-tour-heading" class="font-display text-2xl mt-2">Sal Island highlights: Blue Eye, salt lake &amp; Shark Bay</h3>
+      <p class="mt-3 leading-relaxed text-[color:var(--color-moss)]">This approximately four-hour English-language small-group tour includes hotel pickup and drop-off and admission to Blue Eye and the salt lake. Check the provider's current details and availability before booking.</p>
+      <p class="mt-3 text-sm text-[color:var(--color-moss)]">You can also travel independently and buy the attraction's official ticket on site. Entry to Buracona is paid.</p>
+      <p class="mt-3 text-sm text-[color:var(--color-moss)]">The blue glow depends on conditions; pool access, schedules and opening can change.</p>
+      <p class="mt-3 text-sm text-[color:var(--color-moss)]">Affiliate disclosure: we may earn a commission if you book through this link.</p>
+      <a href={tourUrl} target="_blank" rel="sponsored noopener noreferrer" class="mt-5 flex min-h-12 w-full items-center justify-center rounded-xl bg-[color:var(--color-emerald)] px-5 py-3 text-center font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--color-emerald)]">View tour on Viator ↗</a>
+    </aside>
+  )}
 
   <div class="grid md:grid-cols-12 gap-8 items-start">
     <!-- Detail column -->
